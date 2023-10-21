@@ -15,3 +15,7 @@ Implementation
 - Core language syntax
 - Type checking on Core language
 - refactor PatTrans.hs
+
+Development
+- Testsuits
+- Logging
